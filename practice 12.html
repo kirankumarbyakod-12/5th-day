@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+        .main{
+            display:flex;
+            gap:20px;
+            flex-direction: row;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        .box
+        {
+            padding: 20px;
+            margin: 20px;
+            background-color: #f0f0f0;
+text-align: center;
+border-top: 6px solid blue;
+box-shadow: 10px 10px 10px  green;
+width: 200px;
+height: 250px;
+
+        }
+        .inside{
+border: 2px solid blue;
+width: 50px;
+background-color: rgb(29, 50, 247);
+color: white;
+margin-left: 70px;
+        }
+   
+    .box:hover{
+            border-radius: 0 8px 10px rgb(0, 0, 0) ;
+            transform: translatey(-20px);
+        }
+        @media(max-width:600px){
+            .main{
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+        .inside:hover{
+            color: black;
+            background-color: aqua;
+        }
+        
+       
+    </style>
+</head>
+<body>
+    <h1>our cource</h1>
+<div class="main">
+    <div class="box">
+        <h1><b>prajwal</b></h1>
+        <h1>$2000</h1>
+        <p>html</p>
+        <div class="inside"><b>enroll</b></div><br>  </div>
+
+        <div class="box">
+        <h1><b>sABU BYAKOD</b></h1>
+        <h1>$20000</h1>
+        <p>html+css</p>
+        <div class="inside"><b>enroll</b></div> </div><br>
+
+        <div class="box">
+        <h1><b>MAYA BYAKOD</b></h1>
+        <h1>$50000</h1>
+        <p>html+css+hover</p>
+        <div class="inside"><b>enroll</b></div> </div><br>
+  
+    </div>
+</body>
+</html>

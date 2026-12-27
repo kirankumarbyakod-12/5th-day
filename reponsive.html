@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&display=swap" rel="stylesheet">
+    <style>
+        
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            margin: 0;
+            font-family:Edu VIC WA NT Hand;
+        }
+        header{
+            background-color: rgb(88, 88, 175);
+            width: 100%;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        nav{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background-color: beige;
+            padding: 20px;
+            width: 100%;
+
+        }
+        nav a{
+            text-decoration: none;
+            padding: 5px 10px;
+            color: black;
+
+        }
+        .container{
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 29px;
+            width: 100%;
+            padding: 10px;
+
+        }
+        .card{
+            width: 100%;
+            background-color: rgba(167, 153, 255, 0.613);
+            text-align: center;
+            padding: 10px;
+            border-radius: 60px;
+        }
+        nav:hover{
+            background-color: aqua;
+            transition: 3s;
+        }
+        nav a:hover{
+             color: rgb(237, 237, 237);
+        }
+        .card img{
+    width: 35%;
+            align-items: center;
+            padding: 20px;
+            box-shadow: 3px 3px 7px rgb(170, 95, 255);
+        }
+        h1{
+            font-size: 20px;
+        }
+footer{
+    width: 100%;
+    background-color: black;
+    text-align: center;
+    color: white;
+    padding: 30px;
+
+}
+@media (min-width:600px){
+    .container{
+        grid-template-columns: 1fr 1fr;
+    }
+    
+}
+@media (min-width:900px){
+    .container{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    
+}
+
+    </style>
+</head>
+<body>
+    <header>
+    <H1>RESPONSIVE WEB DESGN </H1>
+    <P>WE ARE USING GRID CONCEPRT IN RWD</P>
+    <hr>
+    </header>
+    <nav>
+        <a href="">home🛖</a>
+        <a href="">about😶‍🌫️</a>
+        <a href="">sreive🫠</a>
+        <a href="">contact📱</a>
+    </nav><hr>
+    <main>
+         <div class="container">
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwWgKcs2OzhjESNqWlEMnIx7eoUcYcMHjqvXPEVKqlHg&s=10" alt="" width="300px" height="300px">
+                <h1>Bugatti’s Newest Ultra-Hypercar Is Among the World’s Most Expensive Cars</h1>
+                <p> the $2.2 million, all-electric Rimac Nevera, the quickest car in the world, as well as a subsidiary supplier of high-performance electric car components</p>
+            </div>
+            <div class="card"> 
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeez16rVgH34mPXqZnS5AlAprFhykbBYoQbZoAfGG0Mw&s=10" alt=""  width="300px" height="300px">
+                <h1>Certified used cars: CUPRA Approved
+           THE HUNT IS YOURS
+</h1>
+<p>Pursue the thrill of the road with absolute certainty. Our certified used cars are selected for those who refuse to compromise on performance or precision.</p>
+
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLqjv7WtOHiQPmZ5gMkawb5ljriteRF__ZjhWWmEvUgA&s" alt=""  width="300px" height="300px">
+                <h1>BMW 330Li LCI-2 M SPORT
+₹ 51,75,000</h1>
+<p>very good car</p>
+            </div>
+         </div>
+    </main>
+    <footer>
+@copy right is resvered for bmw kiran kumar byakod
+    </footer>
+</body>
+</html>
